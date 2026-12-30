@@ -1,0 +1,35 @@
+DOTTI FINANZAS ANDROID — PROYECTO PARA GENERAR APK
+
+ESTO NO ES UN APK COMPILADO. No hay compilador Android en el entorno donde se generó este paquete.
+
+OPCION A — GENERAR APK CON GITHUB (sin Android Studio)
+1. Crear repositorio PRIVADO en GitHub llamado dotti-finanzas-android.
+2. Subir el CONTENIDO de esta carpeta a la raíz del repositorio (incluida .github/workflows/android-apk.yml).
+3. Abrir la pestaña Actions y habilitar workflows si te lo solicita.
+4. Seleccionar 'Construir APK Android' y ejecutar 'Run workflow' (o realizar un push a main).
+5. Al finalizar, entrar a la ejecución y descargar el artefacto 'DottiFinanzas-Android-APK'.
+6. Descomprimir el artefacto: contendrá app-debug.apk instalable en Android.
+7. Para instalar, Android puede requerir permitir instalación desde esta fuente.
+
+OPCION B — ANDROID STUDIO
+1. Abrir esta carpeta como proyecto en Android Studio.
+2. Esperar sincronización Gradle (requiere Internet y Android SDK 35).
+3. Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. Archivo resultante: app/build/outputs/apk/debug/app-debug.apk.
+
+INSTALACION EN PC WINDOWS
+Seguir usando la PWA original en Chrome/Edge en Windows. El APK es solo para Android.
+
+SINCRONIZACION
+La app APK y la PWA de Windows deben conectarse al MISMO Supabase y usuario.
+En cada dispositivo: configurar la URL y la clave pública (NUNCA service_role), iniciar sesión y descargar/subir una copia según corresponda.
+Esta funcionalidad depende de configurar primero supabase.sql y auth; no está activa automáticamente.
+Los datos locales del APK son independientes de los guardados antes en la PWA de Chrome. Exportar/importar o usar nube para migrar.
+Evitar editar ambos dispositivos sin Internet simultáneamente: no hay combinación automática de conflictos.
+
+CHATGPT
+El tutor abre ChatGPT por separado, no es chat embebido ni integración API automática.
+
+SEGURIDAD
+El APK construido con 'debug' sirve para pruebas personales. Para distribución regular se necesita firmar una versión release y gestionar actualizaciones.
+No subir contraseñas, archivos de finanzas ni claves secretas a GitHub.
